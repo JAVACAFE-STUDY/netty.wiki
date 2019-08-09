@@ -11,7 +11,7 @@
 - 3.2 부트스트랩의 구조 
 - 3.3 ServerBootstrap 
   - 3.3.1 ServerBootstrap API
-  - 3.3.2 Bootstrap API
+  - [3.3.2 Bootstrap API](Bootstrap-API)
 - 3.4 마치며 
 
 ### 4장 채널 파이프라인과 코덱 
