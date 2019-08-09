@@ -1,1 +1,2 @@
 - [팀 공간](https://github.com/orgs/JAVACAFE-STUDY/teams/netty)
+- [스터디 출석 및 회비관리](https://docs.google.com/spreadsheets/d/1O_BTO9RSWpF-fw950ymwKXQx4tb96YuQW1zj0ovJfUA/edit?usp=sharing)
