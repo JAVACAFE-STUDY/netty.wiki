@@ -10,7 +10,7 @@
 - 3.1 부트스트랩의 정의 
 - 3.2 부트스트랩의 구조 
 - 3.3 ServerBootstrap 
-  - 3.3.1 ServerBootstrap API
+  - [3.3.1 ServerBootstrap API](3.3.1-ServerBootstrap-API)
   - [3.3.2 Bootstrap API](Bootstrap-API)
 - 3.4 마치며 
 
